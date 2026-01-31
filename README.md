@@ -141,6 +141,4 @@ This project is licensed under the MIT License.
 - **Shadcn/ui** for beautiful UI components
 - **Vercel** for seamless deployment
 
----
 
-Made with ❤️ by [Shubham Kumar Singh](https://github.com/technicalworld383)
